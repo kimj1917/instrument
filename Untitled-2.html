@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="user-input" placeholder="Start typing..." />
+    <p>Hear your name: <span id="output"></span></p>
+
+    <script>
+
+         const inputField = document.getElementById('user-input');
+          const outputDisplay = document.getElementById('output');
+          inputField.addEventListener('input', (event) => {
+    outputDisplay.textContent = event.target.value;
+  });
+
+        const letter = document.getElementById("letter");
+
+        const soundA = newAudio("sounds/a.wav");
+        const soundB = newAudio("sounds/b.wav");
+        const soundC = newAudio("sounds/c.wav");
+        const soundD = newAudio("sounds/d.wav");
+        const soundE = newAudio("sounds/e.wav");
+        const soundF = newAudio("sounds/f.wav");
+        const soundG = newAudio("sounds/g.wav");
+        const soundH = newAudio("sounds/h.wav");
+        const soundI = newAudio("sounds/i.wav");
+        const soundJ = newAudio("sounds/j.wav");
+        const soundK = newAudio("sounds/k.wav");
+        const soundL = newAudio("sounds/l.wav");
+        const soundM = newAudio("sounds/m.wav");
+        const soundN = newAudio("sounds/n.wav");
+        const soundO = newAudio("sounds/o.wav");
+        const soundP = newAudio("sounds/p.wav");
+        const soundQ = newAudio("sounds/q.wav");
+        const soundR = newAudio("sounds/r.wav");
+        const soundS = newAudio("sounds/s.wav");
+        const soundT = newAudio("sounds/t.wav");
+        const soundU = newAudio("sounds/u.wav");
+        const soundV = newAudio("sounds/v.wav");
+        const soundW = newAudio("sounds/w.wav");
+        const soundX = newAudio("sounds/x.wav");
+        const soundY = newAudio("sounds/y.wav");
+        const soundZ = newAudio("sounds/z.wav");
+        
+
+        document.addEventListener("keydown", function(event){
+            if (event.key === "a"){
+                letter.TextContent = "a";
+                soundA.currentTime = 0;
+                soundA.play();
+            }
+            if (event.key === "b"){
+                letter.TextContent = "b";
+                soundB.currentTime = 0;
+                soundB.play();
+            }
+            if (event.key === "c"){
+                letter.TextContent = "c";
+                soundC.currentTime = 0;
+                soundC.play();
+            }
+            if (event.key === "d"){
+                letter.TextContent = "d";
+                soundD.currentTime = 0;
+                soundD.play();
+            }
+            if (event.key === "e"){
+                letter.TextContent = "e";
+                soundE.currentTime = 0;
+                soundE.play();
+            }
+            if (event.key === "f"){
+                letter.TextContent = "f";
+                soundF.currentTime = 0;
+                soundF.play();
+            }
+            if (event.key === "g"){
+                letter.TextContent = "g";
+                soundG.currentTime = 0;
+                soundG.play();
+            }
+            if (event.key === "h"){
+                letter.TextContent = "h";
+                soundH.currentTime = 0;
+                soundH.play();
+            }
+            if (event.key === "i"){
+                letter.TextContent = "i";
+                soundJ.currentTime = 0;
+                soundJ.play();
+            }
+            if (event.key === "k"){
+                letter.TextContent = "k";
+                soundK.currentTime = 0;
+                soundK.play();
+            }
+            if (event.key === "l"){
+                letter.TextContent = "l";
+                soundL.currentTime = 0;
+                soundL.play();
+            }
+            if (event.key === "m"){
+                letter.TextContent = "m";
+                soundM.currentTime = 0;
+                soundM.play();
+            }
+            if (event.key === "n"){
+                letter.TextContent = "n";
+                soundN.currentTime = 0;
+                soundN.play();
+            }
+            if (event.key === "o"){
+                letter.TextContent = "o";
+                soundO.currentTime = 0;
+                soundO.play();
+            }
+            if (event.key === "p"){
+                letter.TextContent = "p";
+                soundP.currentTime = 0;
+                soundP.play();
+            }
+            if (event.key === "q"){
+                letter.TextContent = "q";
+                soundQ.currentTime = 0;
+                soundQ.play();
+            }
+            if (event.key === "r"){
+                letter.TextContent = "r";
+                soundR.currentTime = 0;
+                soundR.play();
+            }
+            if (event.key === "s"){
+                letter.TextContent = "s";
+                soundS.currentTime = 0;
+                soundS.play();
+            }
+            if (event.key === "t"){
+                letter.TextContent = "t";
+                soundT.currentTime = 0;
+                soundT.play();
+            }
+            if (event.key === "u"){
+                letter.TextContent = "u";
+                soundU.currentTime = 0;
+                soundU.play();
+            }
+            if (event.key === "v"){
+                letter.TextContent = "v";
+                soundV.currentTime = 0;
+                soundV.play();
+            }
+            if (event.key === "w"){
+                letter.TextContent = "w";
+                soundW.currentTime = 0;
+                soundW.play();
+            }
+            if (event.key === "x"){
+                letter.TextContent = "x";
+                soundX.currentTime = 0;
+                soundX.play();
+            }
+            if (event.key === "y"){
+                letter.TextContent = "y";
+                soundY.currentTime = 0;
+                soundY.play();
+            }
+            if (event.key === "z"){
+                letter.TextContent = "z";
+                soundZ.currentTime = 0;
+                soundZ.play();
+            }
+        });
+
+        document.addEventListener("keyup", function(){
+            letter.textContent="";
+        });
+    </script>
+</body>
+</html>
